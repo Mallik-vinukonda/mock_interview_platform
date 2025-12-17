@@ -1,0 +1,7 @@
+{
+  "name": "Mock SDE Interviewer",
+  "description": "A real-time conversational AI mock interviewer for Software Engineering roles using Live Audio API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
